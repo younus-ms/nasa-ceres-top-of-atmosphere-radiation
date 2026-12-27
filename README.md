@@ -111,3 +111,17 @@ EBAF is an energy-balanced product, so the global net is tuned to ocean heat con
 
 ### Attribution
 NASA-LaRC CERES EBAF-TOA Edition 4.2.1 (2025), DOI 10.5067/TERRA-AQUA-NOAA20/CERES/EBAF_L3B004.2.1, CC BY 4.0. This app is an independent analysis and is not endorsed by NASA.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 src/build.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 src/build.py` to run after fetching the data from the source.
