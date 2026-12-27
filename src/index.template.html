@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>توازن الإشعاع الأرضي (ناسا) — NASA CERES top-of-atmosphere radiation</title>
+<meta name="description" content="Offline, bilingual analysis of NASA CERES top-of-atmosphere radiation, 2000-03 to 2025-09.">
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <div class="sun" aria-hidden="true"></div>
+      <div>
+        <h1 id="app-title">توازن الإشعاع الأرضي (ناسا)</h1>
+        <p id="app-sub">CERES top-of-atmosphere radiation · 2000-03 – 2025-09</p>
+      </div>
+    </div>
+    <div class="controls">
+      <label><span id="lbl-lang">اللغة</span>
+        <select id="lang-select" aria-label="language">
+          <option value="ar">العربية</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+      <label><span id="lbl-default">اللغة الافتراضية</span>
+        <select id="default-lang" aria-label="default language">
+          <option value="ar">العربية</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</header>
+<nav class="tabs" role="tablist" id="tabs" aria-label="screens"></nav>
+<main>
+  <div class="wrap">
+    <section class="screen active" id="screen-overview" role="tabpanel"></section>
+    <section class="screen" id="screen-series" role="tabpanel"></section>
+    <section class="screen" id="screen-compare" role="tabpanel"></section>
+    <section class="screen" id="screen-sim" role="tabpanel"></section>
+    <section class="screen" id="screen-analyses" role="tabpanel"></section>
+    <section class="screen" id="screen-sources" role="tabpanel"></section>
+  </div>
+</main>
+<footer><div class="wrap" id="foot"></div></footer>
+{{VERIFY}}
+<script id="snapshot-data" type="application/json">{{SNAPSHOT}}</script>
+<script id="analyses-data" type="application/json">{{ANALYSES}}</script>
+<script>
+{{JS}}
+</script>
+</body>
+</html>

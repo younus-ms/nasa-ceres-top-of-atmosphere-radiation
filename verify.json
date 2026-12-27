@@ -1,0 +1,257 @@
+{
+ "total": 41,
+ "all_pass": true,
+ "checks": [
+  {
+   "key": "n_months",
+   "expected": 307.0,
+   "rendered": 307.0,
+   "pass": true
+  },
+  {
+   "key": "globe_rsdt_mean",
+   "expected": 340.3817,
+   "rendered": 340.38,
+   "pass": true
+  },
+  {
+   "key": "globe_rsut_mean",
+   "expected": 98.7816,
+   "rendered": 98.78,
+   "pass": true
+  },
+  {
+   "key": "globe_rlut_mean",
+   "expected": 240.5869,
+   "rendered": 240.59,
+   "pass": true
+  },
+  {
+   "key": "globe_net_mean",
+   "expected": 1.0132,
+   "rendered": 1.01,
+   "pass": true
+  },
+  {
+   "key": "globe_albedo_mean",
+   "expected": 0.2901,
+   "rendered": 0.291,
+   "pass": true
+  },
+  {
+   "key": "globe_abs_sw",
+   "expected": 241.6001,
+   "rendered": 241.6,
+   "pass": true
+  },
+  {
+   "key": "globe_cre_sw",
+   "expected": -45.5467,
+   "rendered": -45.55,
+   "pass": true
+  },
+  {
+   "key": "globe_cre_lw",
+   "expected": 27.7971,
+   "rendered": 27.8,
+   "pass": true
+  },
+  {
+   "key": "globe_cre_net",
+   "expected": -17.7495,
+   "rendered": -17.75,
+   "pass": true
+  },
+  {
+   "key": "globe_net_trend",
+   "expected": 0.4474,
+   "rendered": 0.45,
+   "pass": true
+  },
+  {
+   "key": "globe_net_trend_r2",
+   "expected": 0.4606,
+   "rendered": 0.4611,
+   "pass": true
+  },
+  {
+   "key": "globe_rsut_trend",
+   "expected": -0.7777,
+   "rendered": -0.78,
+   "pass": true
+  },
+  {
+   "key": "globe_rlut_trend",
+   "expected": 0.3858,
+   "rendered": 0.39,
+   "pass": true
+  },
+  {
+   "key": "egypt_net",
+   "expected": -23.2332,
+   "rendered": -23.23,
+   "pass": true
+  },
+  {
+   "key": "egypt_rlut",
+   "expected": 289.359,
+   "rendered": 289.36,
+   "pass": true
+  },
+  {
+   "key": "egypt_albedo",
+   "expected": 0.2949,
+   "rendered": 0.2951,
+   "pass": true
+  },
+  {
+   "key": "egypt_cre_net",
+   "expected": 4.9846,
+   "rendered": 4.98,
+   "pass": true
+  },
+  {
+   "key": "egypt_net_trend",
+   "expected": 0.0992,
+   "rendered": 0.1,
+   "pass": true
+  },
+  {
+   "key": "zone_net_90S-60S",
+   "expected": -99.3982,
+   "rendered": -99.4,
+   "pass": true
+  },
+  {
+   "key": "zone_net_60S-30S",
+   "expected": -23.1818,
+   "rendered": -23.18,
+   "pass": true
+  },
+  {
+   "key": "zone_net_30S-0",
+   "expected": 45.2233,
+   "rendered": 45.22,
+   "pass": true
+  },
+  {
+   "key": "zone_net_0-30N",
+   "expected": 45.0882,
+   "rendered": 45.09,
+   "pass": true
+  },
+  {
+   "key": "zone_net_30N-60N",
+   "expected": -22.7244,
+   "rendered": -22.72,
+   "pass": true
+  },
+  {
+   "key": "zone_net_60N-90N",
+   "expected": -97.1058,
+   "rendered": -97.11,
+   "pass": true
+  },
+  {
+   "key": "chk_rsdt",
+   "expected": 462.694,
+   "rendered": 462.69,
+   "pass": true
+  },
+  {
+   "key": "chk_rsut",
+   "expected": 125.0273,
+   "rendered": 125.03,
+   "pass": true
+  },
+  {
+   "key": "chk_rlut",
+   "expected": 313.6898,
+   "rendered": 313.69,
+   "pass": true
+  },
+  {
+   "key": "chk_net",
+   "expected": 23.977,
+   "rendered": 23.97,
+   "pass": true
+  },
+  {
+   "key": "unw_net",
+   "expected": -28.6398,
+   "rendered": -28.64,
+   "pass": true
+  },
+  {
+   "key": "wgt_net",
+   "expected": 1.0132,
+   "rendered": 1.0,
+   "pass": true
+  },
+  {
+   "key": "conc_top10_share",
+   "expected": 21.2184,
+   "rendered": 21.2,
+   "pass": true
+  },
+  {
+   "key": "ext_alb_max",
+   "expected": 0.7225,
+   "rendered": 0.7221,
+   "pass": true
+  },
+  {
+   "key": "ext_net_max",
+   "expected": 100.6563,
+   "rendered": 100.66,
+   "pass": true
+  },
+  {
+   "key": "antarctic_albedo",
+   "expected": 0.6819,
+   "rendered": 0.6821,
+   "pass": true
+  },
+  {
+   "key": "sahara_albedo",
+   "expected": 0.3316,
+   "rendered": 0.3321,
+   "pass": true
+  },
+  {
+   "key": "amazon_albedo",
+   "expected": 0.3071,
+   "rendered": 0.3071,
+   "pass": true
+  },
+  {
+   "key": "congo_cre_net",
+   "expected": -8.7479,
+   "rendered": -8.75,
+   "pass": true
+  },
+  {
+   "key": "sahel_net_jas",
+   "expected": 51.1287,
+   "rendered": 51.13,
+   "pass": true
+  },
+  {
+   "key": "arctic_net_jja",
+   "expected": -15.8031,
+   "rendered": -15.8,
+   "pass": true
+  },
+  {
+   "key": "tibet_cre_net",
+   "expected": -23.7311,
+   "rendered": -23.73,
+   "pass": true
+  }
+ ],
+ "self_test": {
+  "steps": 870,
+  "errors": []
+ },
+ "browser_console": []
+}
