@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/en-overview.png)
 
+**أسئلة يجيبها:** هل تتسع فجوة الطاقة؟ وأي منطقة تحبس الحرارة أكثر؟
+**Questions it answers:** Is the energy imbalance widening, and which region traps the most heat?
+
 
 **ملف واحد يعمل بلا إنترنت · عربي وإنجليزي · 110 تحليلًا مرقّمًا · 6 محاكاة**
 **One offline file · Arabic and English · 110 numbered analyses · 6 simulations**
