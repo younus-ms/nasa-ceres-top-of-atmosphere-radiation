@@ -1,5 +1,8 @@
 # توازن الإشعاع الأرضي (ناسا) — NASA CERES top-of-atmosphere radiation
 
+![لقطة من البرنامج / Screenshot](shots/en-overview.png)
+
+
 **ملف واحد يعمل بلا إنترنت · عربي وإنجليزي · 110 تحليلًا مرقّمًا · 6 محاكاة**
 **One offline file · Arabic and English · 110 numbered analyses · 6 simulations**
 
